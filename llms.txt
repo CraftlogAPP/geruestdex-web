@@ -62,6 +62,10 @@ Für Gerüstbauer, Dachdecker, Maler und Bauunternehmen in Deutschland, Österre
 - [Google Play](https://play.google.com/store/apps/details?id=com.geruestdex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
+## Gratis-Werkzeuge
+
+- [Gerüstprüfung: Prüfprotokoll gratis online](https://geruestdex.dexware.app/geruest-pruefprotokoll-online.html): Gerüst-Prüfprotokoll für Arbeits- und Schutzgerüste kostenlos online ausfüllen: 12 Prüfpunkte nach TRBS 2121-1, Ampel, als PDF. Ohne Konto.
+
 ## Ratgeber
 
 - [Gerüstprüfung Österreich: § 61 BauV und Fristen](https://geruestdex.dexware.app/ratgeber-geruestpruefung-oesterreich.html): Gerüstprüfung in Österreich nach § 61 BauV: Abnahme durch den Aufsteller, Prüfung durch den Benützer wöchentlich oder monatlich, Hängegerüste täglich.
