@@ -1,13 +1,13 @@
 # GerüstDex
 
-> GerüstDex ist eine App von Dexware. Software für die Gerüstprüfung nach TRBS 2121-1: Prüfung nach Montage, Sturm oder Umbau, Mängel per Ampel, Fotos und PDF-Protokoll. Auch für Schutzgerüste. Android-App bei Google Play, am iPhone im Browser. Gratis: 1 Baustelle in vollem Umfang; Pro 9,99 € im Monat oder 79,99 € im Jahr.
+> GerüstDex ist eine App von Dexware. Software für die Gerüstprüfung angelehnt an TRBS 2121-1: Prüfung nach Montage, Sturm oder Umbau, Mängel per Ampel, Fotos, PDF-Protokoll. Auch für Schutzgerüste. Android-App bei Google Play, am iPhone im Browser. Gratis: 1 Baustelle in vollem Umfang; Pro 9,99 € im Monat oder 79,99 € im Jahr.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://geruestdex.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
 ## Was GerüstDex macht
 
-- Zwölf Punkte, jeder erklärt: 12 Prüfpunkte nach TRBS 2121-1, zu jedem eine kurze Erklärung. Grün heißt beobachten, Orange Bereich sperren, Rot Gerüst sofort sperren, und die Sperrung bleibt dokumentiert, bis der Mangel behoben ist.
-- Gerüstart, System, Lastklasse: Bauart, System, Ersteller und Aufbaudatum, dazu Last- und Breitenklasse nach EN 12811-1. Der Vorarbeiter hält die tägliche Inaugenscheinnahme fest, die Bauleitung sieht alle Baustellen auf einen Blick.
+- Zwölf Punkte, jeder erklärt: 12 Prüfpunkte angelehnt an TRBS 2121-1, zu jedem eine kurze Erklärung. Grün heißt beobachten, Orange Bereich sperren, Rot Gerüst sofort sperren, und die Sperrung bleibt dokumentiert, bis der Mangel behoben ist.
+- Gerüstart, System, Lastklasse: Bauart, System, Ersteller und Aufbaudatum, dazu Last- und Breitenklasse nach EN 12811-1. Der Vorarbeiter hält die Inaugenscheinnahme vor dem Gebrauch fest, die Bauleitung sieht alle Baustellen auf einen Blick.
 - Protokoll für SiGeKo und Auftraggeber: PDF je Baustelle und Zeitraum, mit der Rechtsgrundlage für Deutschland, Österreich oder die Schweiz, auch für Versicherung oder BG. Eine gespeicherte Prüfung lässt sich nicht umschreiben, nur mit Begründung stornieren.
 
 ## Am PC im Dexware-Dashboard
@@ -37,17 +37,18 @@ Für Gerüstbauer, Dachdecker, Maler und Bauunternehmen in Deutschland, Österre
 
 ## Was GerüstDex nicht ist
 
+- Keine Behörden-App: GerüstDex ist ein privates Produkt von Dexware und steht in keiner Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden.
 - Kein Ersatz für die befähigte Person: GerüstDex unterstützt ausschließlich bei der Dokumentation und ersetzt keine fachliche Beurteilung. GerüstDex nimmt ihr die Prüfung nicht ab, sondern hält fest, was sie festgestellt hat.
 - Keine Rechtsberatung: Die Ratgeber von GerüstDex geben die Vorschriften allgemein verständlich wieder und ersetzen keine Rechtsberatung.
 - Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft GerüstDex im Browser (Gerüste prüfen — mit Checkliste, Fotos und Unterschrift). QR-Scan, Erinnerungen und einige Extras gibt es vorerst nur in der Android-App.
 
 ## Kurz beantwortet
 
-- Wann muss ein Gerüst geprüft werden? Eine feste Frist in Wochen gibt es nicht. Geprüft wird nach der Montage und jeder Änderung, vor der Benutzung durch jeden Nutzer und nach Ereignissen wie Sturm, Unfall, Frost oder längerer Unterbrechung.
+- Wann muss ein Gerüst geprüft werden? In Deutschland gibt es keine feste Frist in Wochen. Geprüft wird nach der Montage und jeder Änderung, vor der Benutzung durch jeden Nutzer und nach Ereignissen wie Sturm, Unfall, Frost oder längerer Unterbrechung.
 - Wer ist die befähigte Person? Nach TRBS 1203 jemand mit Berufsausbildung, Berufserfahrung und zeitnaher Tätigkeit im Gerüstbau, häufig Kolonnenführer, Gerüstbaumeister oder geschulte Poliere.
 - Was muss im Prüfprotokoll eines Gerüsts stehen? Art, Umfang und Ergebnis der Prüfung sowie Name und Unterschrift der zur Prüfung befähigten Person, so verlangt es in Deutschland § 14 Abs. 7 BetrSichV.
-- Gibt es eine Software für die Gerüstprüfung? Ja. GerüstDex ist eine App für die Gerüstprüfung nach TRBS 2121-1: Du wählst „Prüfung durch befähigte Person“ oder „Inaugenscheinnahme (Nutzer)“, gehst die 12 Prüfpunkte mit Erklärung durch und stufst Mängel per Ampel mit Foto ein.
-- Gibt es eine App für die Prüfung von Schutzgerüsten? Ja. In GerüstDex wählst du als Gerüstart auch Schutz- und Fanggerüst oder Dachfanggerüst. Die Baustelle prüfst du mit denselben 12 Punkten nach TRBS 2121-1, vom Belag bis zum Schutz Dritter.
+- Gibt es eine Software für die Gerüstprüfung? Ja. GerüstDex ist eine App für die Gerüstprüfung angelehnt an TRBS 2121-1: Du wählst „Prüfung durch befähigte Person“ oder „Inaugenscheinnahme (Nutzer)“, gehst die 12 Prüfpunkte mit Erklärung durch und stufst Mängel per Ampel mit Foto ein.
+- Gibt es eine App für die Prüfung von Schutzgerüsten? Ja. In GerüstDex wählst du als Gerüstart auch Schutz- und Fanggerüst oder Dachfanggerüst. Die Baustelle prüfst du mit denselben 12 Punkten angelehnt an TRBS 2121-1, vom Belag bis zum Schutz Dritter.
 - Darf ich einen fehlenden Anker selbst ersetzen? Nein, nicht eigenmächtig. Änderungen am Gerüst nimmt der Gerüstersteller oder eine von ihm beauftragte fachkundige Person vor, danach wird neu geprüft.
 - Gibt es GerüstDex auch am PC? Ja — im Dexware-Dashboard siehst du Baustellen, Prüfungen, Mängel und Prüfberichte im Browser.
 - Alle Antworten: https://geruestdex.dexware.app/#faq
