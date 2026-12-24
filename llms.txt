@@ -51,6 +51,7 @@ Für Gerüstbauer, Dachdecker, Maler und Bauunternehmen in Deutschland, Österre
 - Gibt es eine App für die Prüfung von Schutzgerüsten? Ja. In GerüstDex wählst du als Gerüstart auch Schutz- und Fanggerüst oder Dachfanggerüst. Die Baustelle prüfst du mit denselben 12 Punkten angelehnt an TRBS 2121-1, vom Belag bis zum Schutz Dritter.
 - Darf ich einen fehlenden Anker selbst ersetzen? Nein, nicht eigenmächtig. Änderungen am Gerüst nimmt der Gerüstersteller oder eine von ihm beauftragte fachkundige Person vor, danach wird neu geprüft.
 - Gibt es GerüstDex auch am PC? Ja — im Dexware-Dashboard siehst du Baustellen, Prüfungen, Mängel und Prüfberichte im Browser.
+- In welchen Sprachen gibt es GerüstDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. Der Prüfbericht bleibt bei einem Betrieb in Deutschland auf Deutsch, auch wenn ein Prüfer die App auf Polnisch benutzt. Was du selbst einträgst, übersetzt die App nicht.
 - Alle Antworten: https://geruestdex.dexware.app/#faq
 
 ## Seiten
